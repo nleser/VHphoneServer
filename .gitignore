@@ -76,3 +76,4 @@ yarn-error.log
 
 # MySql server
 .env
+server.ts
